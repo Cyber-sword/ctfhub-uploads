@@ -1,0 +1,7 @@
+# 临时工作目录
+.verify_tmp/
+.diag/
+# 本地工具与分发产物
+.tools/
+dist/
+.playwright-mcp/

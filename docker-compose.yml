@@ -1,0 +1,9 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ctfhub-uploads-web:1.0
+    container_name: ctfhub-uploads-web
+    ports: ["26112:80"]
+    restart: unless-stopped
